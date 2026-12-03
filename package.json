@@ -23,7 +23,7 @@
     "@emailjs/browser": "^4.4.1",
     "@fontsource/instrument-sans": "^5.2.8",
     "@huggingface/inference": "^4.13.4",
-    "@huggingface/transformers": "^3.8.1",
+    "@huggingface/transformers": "^4.3.2",
     "@mlc-ai/web-llm": "^0.2.80",
     "@portabletext/react": "^3.2.1",
     "@sanity/client": "^6.29.1",
