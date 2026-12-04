@@ -103,6 +103,12 @@ async function main() {
     '```',
     '## Continuous integration',
     'GitHub Actions audits dependencies and builds both the portfolio and Sanity Studio on pull requests. Changed JavaScript and TypeScript files are linted.',
+    '## License',
+    'This project is licensed under the [MIT License](LICENSE).',
+    '## Security',
+    'Please report suspected vulnerabilities privately through [GitHub Security Advisories](https://github.com/dhidroid/dhidroid-portfolio/security/advisories/new). Do not disclose security issues in public issues or discussions.',
+    '## Code of Conduct',
+    'Participation in this project is subject to the [Code of Conduct](CODE_OF_CONDUCT.md).',
     '## Contributors',
     contributorsMd || '- No contributors found or GITHUB_TOKEN not set',
   ]
