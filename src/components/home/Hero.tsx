@@ -10,7 +10,7 @@ import { VoronoiStipplingAscii } from "./VoronoiStipplingAscii";
 import { Modal } from "../ui/Modal";
 
 import { Document, Page, pdfjs } from 'react-pdf';
-import ResumePDF from "../../assets/Dhineshkumar_thirupathi.pdf";
+
 
 // Styles for react-pdf
 import 'react-pdf/dist/Page/AnnotationLayer.css';
@@ -24,6 +24,7 @@ const BADGE_DATA = [
   { id: "1a762b61-e521-4e8f-8668-9554a3f51996", title: "Badge 2", url: "https://www.credly.com/badges/1a762b61-e521-4e8f-8668-9554a3f51996/public_url" }
 ];
 
+const ResumePDF:string = "https://dhidroid.github.io/DhineshKumar_RN_Mobile_Resume/resume.pdf"
 // Custom Rotating Technical SVG Badge for Swiss precision visual tone
 const TechCompassSVG = () => (
   <div className="relative w-36 h-36 md:w-44 md:h-44 flex items-center justify-center pointer-events-none select-none my-4">
